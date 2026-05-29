@@ -1,0 +1,401 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(229, 235, 236, 0.933);
+}
+
+
+.container {
+    position: relative;
+
+    margin-left: 90px;
+    margin-right: 90px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 30px 0;
+
+    border-bottom: 2px solid rgba(92, 92, 92, 0.17);
+
+    align-items: center;
+}
+
+.logo {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+}
+
+.nav-links ul, a{
+    display: flex;
+    list-style: none;
+    text-decoration: none;
+    gap: 40px;
+
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 550;
+    font-size: 17px;
+    color: black;
+}
+
+.nav-icons {
+    display: flex;
+    font-size: 30px;
+    gap: 30px;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+
+    width: 100%;
+    height: 90px;
+
+    margin: 60px;
+
+}
+
+.hero-text {
+    position: absolute;
+
+    width: 100%;
+
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 30px;
+}
+
+.left-text {
+    position: absolute;
+    top: 33%;
+}
+
+.left-text h6 {
+    position: relative;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    /* margin-bottom: 20px; */
+    bottom: 10px;
+}
+
+.left-text h2 {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+}
+
+/* RIGHT CIRCULAR TEXT */
+
+.circular-text {
+    position: absolute;
+    z-index: 2;
+    top: 30%;
+    right: 0;
+}
+
+.circular-text img {
+    height: 150px;
+}
+
+/* CARDS */
+
+.cards {
+    width: 100%;
+    height: 450px;
+
+    padding-top: 30px;
+    padding-bottom: 30px;
+    position: relative;
+    
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 200px);
+
+    grid-template-areas: 
+    "left-card top-left-card center-card top-right-card right-card"
+    "left-card bottom-left-card center-card bottom-right-card right-card";
+    
+    gap: 20px;
+}
+
+.cards div {
+    border-radius: 30px;
+
+    position: relative;
+}
+
+.left-card {
+    height: 230px;
+
+    /* background-color: orange; */
+    background-image: url(./models/left.jpeg);
+    background-size: 250px;
+    background-repeat: no-repeat;
+    background-position: top;
+    
+    grid-area: left-card;
+
+    align-self: center;
+
+}
+
+.top-left-card {
+    height: 150px;
+
+    background-image: url(./models/left-top.jpeg);
+    background-size: 250px;
+    background-repeat: no-repeat;
+    background-position-y: ;
+
+    grid-area: top-left-card;
+
+    top: 25px;
+}
+
+.bottom-left-card {
+    height: 200px;
+
+    background-image: url(./models/left-bottom.jpeg);
+    background-size: 240px;
+    background-repeat: no-repeat;
+
+    grid-area: bottom-left-card;
+
+    bottom: 30px;
+}
+
+.center-card {
+    background-image: url(./models/center.jpeg);    
+    background-size: 300px;
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-position-y: top;
+    
+    grid-area: center-card;
+
+    height: 400px;
+
+    align-self: center;
+}
+
+.top-right-card {
+    height: 200px;
+
+    background-image: url(./models/right-top.jpeg);
+    background-size: 250px;
+    background-repeat: no-repeat;
+
+    grid-area: top-right-card;
+
+    top: 25px;
+}
+
+.bottom-right-card {
+    height: 150px;
+
+    background-image: url(./models/right-bottom.jpeg);
+    background-size: 250px;
+    background-repeat: no-repeat;
+
+    grid-area: bottom-right-card;
+
+    top: 20px;
+}
+
+.right-card {
+    background-image: url(./models/right.jpeg);
+    background-size: 240px;
+    
+    background-color: lightgreen;
+    grid-area: right-card;
+
+    height: 200px;
+
+    align-self: center;
+}
+
+/* BOTTOM */
+
+.bottom-left-text {
+    position: absolute;
+    top: 92%;
+}
+
+.bottom-left-text h1 {
+    position: relative;
+    font-family: Arial, sans-serif;
+    font-size: 80px;
+    padding: 0;
+    bottom: -20px;
+}
+
+.bottom-left-text p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 550;
+
+    line-height: 1.9;
+}
+
+.bottom-left-text img {
+    height: 70px;
+    margin-top: 20px;
+}
+
+.sign-wrap::before {
+    content: "";
+    position: absolute;
+    top: 95%;
+    left: 8px;
+    width: 53%;
+    height: 7px;
+    background-color: rgb(199, 199, 30);
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.bottom-left-text img {
+    position: relative;
+    z-index: 2;
+}
+
+
+.bottom-right-text {
+    width: 300px;
+    position: absolute;
+    top: 108%;
+    left: 80%;
+}
+
+.bottom-right-text h6 {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.bottom-element {
+    display: flex;
+    position: absolute;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.num {
+    font-size: 70px;
+    font-family: Arial, sans-serif;
+    font-weight: normal;
+}
+
+.bottom-element p {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 550;
+}
+
+.arrow-btn {
+    position: relative;
+    height: 65px;
+    width: 90px;
+    border-radius: 50%;
+    background: black;
+}
+
+.arrow-btn i{
+    color: white;
+    position: absolute;
+    top: 24%;
+    right: 24%;
+    font-size: 30px
+    
+}
+
+.bottom-button {
+    position: absolute;
+    top: 110%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.bottom-button button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 16px 20px;
+    font-family: Arial, sans-serif;
+    border-radius: 20px;
+    background: #ffff;
+    border: 1px solid lightgrey;
+
+    font-weight: 550;
+}
+
+button i {
+    font-size: 25px;
+}
+
+/* FLOWER */
+
+/* .flower {
+    position: absolute;
+    /* height: 100vw;
+    width: 100vw; 
+} */
+
+.top-left-flower img{
+    position: absolute;
+    height: 60px;
+    top: 22%;
+}
+
+.middle-left-flower img{
+    position: absolute;
+    height: 105px;
+    top: 35%;
+    left: 19%;
+}
+
+.bottom-left-flower img{
+    position: absolute;
+    height: 60px;
+    top: 110%;
+    left: 33%;
+}
+
+.top-right-flower img{
+    position: absolute;
+    height: 50px;
+    top: 22%;
+    right: 0;
+}
+
+.middle-star img {
+    position: absolute;
+    height: 57px;
+    top: 43%;
+    left: 48%
+}
+
+.bottom-right-flower img{
+    position: absolute;
+    height: 50px;
+    top: 90%;
+    right: 40px;
+}
